@@ -6,4 +6,12 @@ Base format for how to do this was taken from [Stackoverflow exchnge](https://st
 Bla bla <sup id="a1">[1](#f1)</sup>
 Then from within the footnote, link back to it.
 
+## Embedding GIFs in wikis
+Stackoverflow on using GIFs with Github -> [here](https://stackoverflow.com/questions/60094768/how-to-display-an-animated-gif-in-a-github-readme-file)
+
+
+
+## FOOTNOTES
+
 <b id="f1">1</b> Footnote content here. [↩](#a1)
+
