@@ -1,5 +1,6 @@
 # Difference Between Projects and Repositories
 Under the hood stuff, files, wikis, templates, etc. -> Repository
+
 Dashboard, tasks, timelines, issues -> Project
 # Markdown
 # Internal Lab Template
